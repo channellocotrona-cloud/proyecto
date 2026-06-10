@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODS 2 - Hambre Cero</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f9f9f9;
+            color:#333;
+        }
+
+        header{
+            background:white;
+            padding:15px;
+            position:sticky;
+            top:0;
+            box-shadow:0 2px 5px rgba(0,0,0,0.1);
+            z-index:1000;
+        }
+
+        nav ul{
+            display:flex;
+            justify-content:center;
+            list-style:none;
+            gap:30px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#333;
+            font-weight:bold;
+        }
+
+        section{
+            padding:50px;
+            text-align:center;
+        }
+
+        h2{
+            color:#c98b00;
+            margin-bottom:15px;
+        }
+
+        p{
+            margin-bottom:20px;
+        }
+
+        /* CARRUSEL */
+
+        .carrusel{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            gap:15px;
+            margin-top:20px;
+        }
+
+        .carrusel img{
+            width:80%;
+            max-width:800px;
+            height:450px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        .prev,
+        .next{
+            background:#d4a017;
+            color:white;
+            border:none;
+            padding:12px 18px;
+            font-size:22px;
+            border-radius:50%;
+            cursor:pointer;
+        }
+
+        .prev:hover,
+        .next:hover{
+            background:#b8860b;
+        }
+
+        /* EQUIPO */
+
+        .equipo{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            width:250px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* ACCIONES */
+
+        .acciones ul{
+            list-style:disc;
+            width:350px;
+            margin:auto;
+            text-align:left;
+        }
+
+        /* VIDEO */
+
+        video{
+            width:80%;
+            max-width:800px;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#d4a017;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="#informacion">Información</a></li>
+            <li><a href="#importancia">Importancia</a></li>
+            <li><a href="#equipo">Quiénes somos</a></li>
+            <li><a href="#accion">Acción</a></li>
+            <li><a href="#video">Video</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="informacion">
+
+    <h2>¿Qué es Hambre Cero?</h2>
+
+    <p>
+        El ODS 2 busca poner fin al hambre, mejorar la nutrición y promover la agricultura sostenible para garantizar que todas las personas tengan acceso a alimentos saludables.
+    </p>
+
+    <div class="carrusel">
+
+        <button class="prev" onclick="cambiarImagen(-1)">❮</button>
+
+        <img id="imagenCarrusel" src="imagen1.jpg" alt="ODS Hambre Cero">
+
+        <button class="next" onclick="cambiarImagen(1)">❯</button>
+
+    </div>
+
+</section>
+
+<section id="importancia">
+
+    <h2>Importancia</h2>
+
+    <p>
+        El hambre afecta a millones de personas. Combatirla es esencial para mejorar la salud, el desarrollo y la calidad de vida en el mundo.
+    </p>
+
+</section>
+
+<section id="equipo">
+
+    <h2>¿Quiénes somos?</h2>
+
+    <p>
+        Somos un equipo comprometido con la difusión del ODS Hambre Cero.
+    </p>
+
+    <div class="equipo">
+
+        <div class="card">
+            <h3>Aydee Roque Reyes</h3>
+            <p>Especialista en Nutrición</p>
+        </div>
+
+        <div class="card">
+            <h3>Erick Sarabia Hernández</h3>
+            <p>Desarrollador Web</p>
+        </div>
+
+        <div class="card">
+            <h3>Naomy García Baeza</h3>
+            <p>Investigadora Social</p>
+        </div>
+
+        <div class="card">
+            <h3>Aline Sarahí Herrera Martínez</h3>
+            <p>Diseñadora Web</p>
+        </div>
+
+        <div class="card">
+            <h3>Bruno Rosas Flores</h3>
+            <p>Coordinador del Proyecto</p>
+        </div>
+
+        <div class="card">
+            <h3>Maydelline Romina Rodríguez Rodríguez</h3>
+            <p>Analista de Datos Alimentarios</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="accion" class="acciones">
+
+    <h2>¿Qué podemos hacer?</h2>
+
+    <ul>
+        <li>Reducir el desperdicio de alimentos.</li>
+        <li>Apoyar a productores locales.</li>
+        <li>Donar alimentos.</li>
+        <li>Promover una alimentación saludable.</li>
+        <li>Difundir información sobre el ODS 2.</li>
+    </ul>
+
+</section>
+
+<section id="video">
+
+    <h2>Video Informativo</h2>
+
+    <p>
+        Conoce más sobre el Objetivo de Desarrollo Sostenible Hambre Cero.
+    </p>
+
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+    </video>
+
+</section>
+
+<footer>
+    <p>ODS 2 - Hambre Cero | Proyecto Escolar 2026</p>
+</footer>
+
+<script>
+
+const imagenes = [
+    "1.jpg",
+    "2.jpg",
+    "3.jpg",
+    "4.jpg",
+    "5.jpg"
+];
+
+let indice = 0;
+
+function cambiarImagen(direccion){
+
+    indice += direccion;
+
+    if(indice < 0){
+        indice = imagenes.length - 1;
+    }
+
+    if(indice >= imagenes.length){
+        indice = 0;
+    }
+
+    document.getElementById("imagenCarrusel").src = imagenes[indice];
+}
+
+setInterval(function(){
+    cambiarImagen(1);
+},3000);
+
+</script>
+
+</body>
+</html>
